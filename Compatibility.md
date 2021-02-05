@@ -33,7 +33,7 @@ Yes | partial | No | key state mode
 Windows | Linux | MacOS | Feature
 --- | --- | --- | ---
 Yes | Yes | Yes | LANGUAGE_US_ENGLISH
-Yes | Yes | Yes | LANGUAGE_UK_ENGLISH
+Yes | Yes | No | LANGUAGE_UK_ENGLISH
 Yes | Yes | Yes | LANGUAGE_CAN_ENGLISH
 Yes | Yes | Yes | LANGUAGE_AUS_ENGLISH
 No | No | No | LANGUAGE_SPA_SPANISH
