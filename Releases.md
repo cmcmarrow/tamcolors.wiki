@@ -76,7 +76,6 @@ All versions of tamcolors excluding broken releases.
 ### 1.0.4
 * 8/13/2020
 * added more examples
-* bdist_wheel for Linux
 * cleaned up win_tam, uni_tam and any_tam
 * added alpha color for TAMBuffer
 * set and get rgb value of color (fixed PowerShell colors)
