@@ -12,7 +12,8 @@ The core class Buffer was also made, but at this time, it was called textBuffer.
 textbuffer could draw itself to the screen but not over itself.
 
 ## 2019
-tamcolors was abandoned :(
+tamcolors was worked on in private under the name tma.
+But from the publics view, tamcolors was abandoned :(
 
 ## 2020
 The overhaul begins! tamcolors was no longer happy with being a simple plan terminal color outputter.
