@@ -8,7 +8,7 @@ At this time, tamcolors was only on Windows, written in C++. The C++ library let
 tamcolors made its way to Python!
 tamcolors could print onto the console on MacOS, Linux and Windows.
 This is where the first usable release 0.2.0 made it onto pypi on 1 February 2021.
-The core class Buffer was also made, but at this time, it was called textBuffer.
+The core class Surface was also made, but at this time, it was called textBuffer.
 textbuffer could draw itself to the screen but not over itself.
 
 ## 2019
